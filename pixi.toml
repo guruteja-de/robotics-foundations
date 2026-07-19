@@ -1,0 +1,12 @@
+[workspace]
+authors = ["Guru Teja <gurutejalearnings@gmail.com>"]
+channels = ["conda-forge"]
+name = "robotics-foundations"
+platforms = ["linux-64"]
+version = "0.1.0"
+
+[tasks]
+
+[dependencies]
+python = "3.12.*"
+mujoco = ">=3.10.0,<4"
